@@ -20,30 +20,11 @@
 
 ### 🛠️ Tech Stack
 
-**Programming Languages**
-- Python
-- JavaScript
-- SQL
+### 🛠️ Tech Stack
 
-**Frontend**
-- HTML
-- CSS
-- JavaScript
-- React
-
-**Backend**
-- Python
-- Django
-
-**Database**
-- MySQL
-- PostgreSQL
-
-**Tools**
-- Git
-- GitHub
-- VS Code
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django,js,react,html,css,mysql,postgres,git,github,vscode" />
+</p>
 ---
 
 ### 🚀 Featured Projects
@@ -67,3 +48,19 @@
 <p align="center">
   <i>Always learning. Always building. Always improving.</i>
 </p>
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Abbhhiix&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abbhhiix&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Abbhhiix&theme=tokyonight&hide_border=true" />
+</p>
+
