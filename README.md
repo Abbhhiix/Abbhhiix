@@ -3,64 +3,96 @@
 <h3 align="center">Python Full Stack Developer | Aspiring Software Engineer</h3>
 
 <p align="center">
-  Building projects, learning new technologies and solving problems through code.
+  Building practical applications and exploring new technologies.
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science Engineering graduate.
+- 🎓 B.Tech Computer Science and Engineering graduate.
 - 💻 Interested in Python Full Stack Development.
 - 🌱 Currently learning Django, React and Data Analytics.
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🚀 Love building practical projects and exploring new technologies.
+- 🚀 Enjoy building real-world projects and solving problems through code.
+- 📍 Based in Kannur, Kerala, India.
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### 🛠️ Tech Stack
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js" />
+</p>
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
+</p>
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django" />
+</p>
+
+**Database & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Steganalysis System
+A Python-based project focused on detecting and analysing hidden information in digital images.
+
+**Technologies:** Python, OpenCV, NumPy, Scikit-learn, Django.
+
+### 2. Smart Meal Planner
+A project designed to provide personalized meal planning and recommendations.
+
+**Technologies:** Python, Machine Learning, Scikit-learn.
+
+### 3. Developer Portfolio
+A personal portfolio website showcasing my skills, projects and development journey.
+
+**Technologies:** React, JavaScript, HTML, CSS.
+
+### 4. Expense Tracker
+An application for recording, managing and monitoring personal expenses.
+
+**Technologies:** Python.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology – Computer Science and Engineering**
+
+Vimal Jyothi Engineering College  
+2022 – 2026
+
+---
+
+## 🌐 Connect With Me
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,js,react,html,css,mysql,postgres,git,github,vscode" />
+  <a href="https://github.com/Abbhhiix">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://abhishek-portfolio-five-bay.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge" />
+  </a>
 </p>
----
-
-### 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| Steganalysis System | Detecting and analysing hidden information in images. |
-| Smart Meal Planner | A project for personalized meal planning. |
-| Expense Tracker | Tracking and managing expenses. |
-| Developer Portfolio | Personal portfolio built using React. |
-
----
-
-### 🌐 Connect With Me
-
-- Portfolio: [Visit My Portfolio](https://abhishek-portfolio-five-bay.vercel.app/)
-- GitHub: [Abbhhiix](https://github.com/Abbhhiix)
 
 ---
 
 <p align="center">
-  <i>Always learning. Always building. Always improving.</i>
+  <i>"Always learning, building and improving."</i>
 </p>
-
----
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Abbhhiix&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abbhhiix&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-### 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Abbhhiix&theme=tokyonight&hide_border=true" />
-</p>
-
